@@ -22,7 +22,7 @@
       <!-- One pictogram per point, and a grey one for each point lost. At zero one grey one stays, so the number still has a label. -->
       <span class="row">
         {#each { length: Math.max(1, value, max ?? 0) }, i}
-          <span class={['slot', { lost: i >= value }]}><img src="/art/ui/{icon}.webp" alt={i === 0 ? label : ''} /></span>
+          <span class={['slot', { lost: i >= value }]}><img src="art/ui/{icon}.webp" alt={i === 0 ? label : ''} /></span>
         {/each}
       </span>
     </li>

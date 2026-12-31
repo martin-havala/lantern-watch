@@ -35,13 +35,13 @@
 
 <!-- Fills its parent, which sets the size through --card-width. -->
 <span class="face">
-  <img class="picture" src="/art/cards/{card.id}.webp" alt="" />
+  <img class="picture" src="art/cards/{card.id}.webp" alt="" />
   <span class="name">{card.name}</span>
   <span class="type">{card.type}</span>
   <!-- Hidden from screen readers: the card text says the same in words. -->
   <span class="pictograms" aria-hidden="true">
     {#each pictograms(card.effects) as { icon, amount }, j (j)}
-      <span class="pictogram"><img class="icon" src="/art/ui/{icon}.webp" alt="" />{amount}</span>
+      <span class="pictogram"><img class="icon" src="art/ui/{icon}.webp" alt="" />{amount}</span>
     {/each}
   </span>
   <span class="text">{card.text}</span>

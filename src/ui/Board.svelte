@@ -357,7 +357,7 @@
     {#each TEXTURED as t (t)}
       {#each ['', '-night'] as time (time)}
         <pattern id="ground-{t}{time}" patternUnits="userSpaceOnUse" width={TEXTURE_TILE} height={TEXTURE_TILE}>
-          <image href="/art/terrain{time}/{t}.webp" width={TEXTURE_TILE} height={TEXTURE_TILE} preserveAspectRatio="none" />
+          <image href="art/terrain{time}/{t}.webp" width={TEXTURE_TILE} height={TEXTURE_TILE} preserveAspectRatio="none" />
         </pattern>
       {/each}
     {/each}
@@ -408,7 +408,7 @@
           {#each ['', '-night'] as time (time)}
             <image
               class={time && ['at-night', { dark }]}
-              href="/art/places{time}/{placeKind(tile)}.webp"
+              href="art/places{time}/{placeKind(tile)}.webp"
               x={-PLACE_BOX / 2}
               y={-PLACE_BOX / 2}
               width={PLACE_BOX}
@@ -419,7 +419,7 @@
       {/if}
       {#if isPlayer(tile)}
         <image
-          href="/art/hero/lantern-bearer.webp"
+          href="art/hero/lantern-bearer.webp"
           x={-PLAYER_BOX / 2}
           y={-PLAYER_BOX / 2}
           width={PLAYER_BOX}
@@ -445,7 +445,7 @@
         <circle class="alert" r={monsterBox(m.boss) * 0.62} fill="url(#alert-glow)" />
       {/if}
       <image
-        href="/art/creatures/{m.kind}.webp"
+        href="art/creatures/{m.kind}.webp"
         x={-monsterBox(m.boss) / 2}
         y={-monsterBox(m.boss) / 2}
         width={monsterBox(m.boss)}
@@ -485,7 +485,7 @@
       <div class="tip-stats">
         {#if tipContent.ground}<span class="tip-ground">{tipContent.ground}</span>{/if}
         {#each tipContent.stats as { icon, label, value } (icon)}
-          <div><img src="/art/ui/{icon}.webp" alt={label} />{value}</div>
+          <div><img src="art/ui/{icon}.webp" alt={label} />{value}</div>
         {/each}
       </div>
     {/if}

@@ -117,7 +117,7 @@
   <div class="backdrop" transition:fade>
     <div class="dialog" role="dialog" aria-modal="true" aria-label="Game over">
       {#if game.phase === 'won'}
-        <img class="hamlet" src="/art/hamlet.webp" alt="Lantern Watch at dawn" />
+        <img class="hamlet" src="art/hamlet.webp" alt="Lantern Watch at dawn" />
         <h2>The hamlet holds</h2>
         <p>The Ashen Colossus fell on {timeLabel(game.turn)}. Lantern Watch is safe.</p>
       {:else}

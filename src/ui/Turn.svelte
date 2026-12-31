@@ -16,19 +16,19 @@
 </script>
 
 <section class="status">
-  <h2><img src="/art/ui/{dark ? 'moon' : 'sun'}.webp" alt="" />{timeLabel(game.turn)}</h2>
+  <h2><img src="art/ui/{dark ? 'moon' : 'sun'}.webp" alt="" />{timeLabel(game.turn)}</h2>
   {#if dark}
     <p class="dark">
       <strong>Darkness</strong>
-      <span title="Attack">−{NIGHT_MIGHT_LOSS}<img src="/art/ui/might.webp" alt="attack" /></span>
-      <span title="Stamina">−{NIGHT_STAMINA_LOSS}<img src="/art/ui/stamina.webp" alt="stamina" /></span>
+      <span title="Attack">−{NIGHT_MIGHT_LOSS}<img src="art/ui/might.webp" alt="attack" /></span>
+      <span title="Stamina">−{NIGHT_STAMINA_LOSS}<img src="art/ui/stamina.webp" alt="stamina" /></span>
     </p>
   {/if}
   {#each game.blows as { name, lost, blocked }, i (i)}
     <p class="blow">
       <span><strong>{name}</strong> hit you</span>
-      {#if blocked > 0}<span title="Taken by your shield">−{blocked}<img src="/art/ui/shield.webp" alt="shield" /></span>{/if}
-      {#if lost > 0 || blocked === 0}<span title="Health">−{lost}<img src="/art/ui/health.webp" alt="health" /></span>{/if}
+      {#if blocked > 0}<span title="Taken by your shield">−{blocked}<img src="art/ui/shield.webp" alt="shield" /></span>{/if}
+      {#if lost > 0 || blocked === 0}<span title="Health">−{lost}<img src="art/ui/health.webp" alt="health" /></span>{/if}
     </p>
   {/each}
   {#if game.omen}
