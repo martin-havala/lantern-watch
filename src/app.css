@@ -1,0 +1,66 @@
+:root {
+  color-scheme: dark;
+  /* Art deco palette: navy and ivory carry each surface, with brass and vermilion as single accents. */
+  --paper: #efe6cc;
+  --paper-light: #f8f2e0;
+  --paper-edge: #d8c79a;
+  --ink: #1f2a44;
+  --ink-soft: #2f6f6b;
+  --ink-deep: #141c2f;
+  --lantern: #c69a3e;
+  --ember: #b5492e;
+  --ember-text: #8f3620;
+  --dusk-top: #1f2a44;
+  --dusk-bottom: #141c2f;
+  /* Engraved hatching, like dry-point lines, layered over ivory surfaces only so text on them stays crisp. */
+  --grain: repeating-linear-gradient(45deg, rgb(31 42 68 / 0.07) 0 1px, transparent 1px 6px);
+  font-family: Futura, 'Avenir Next', 'Century Gothic', 'Trebuchet MS', sans-serif;
+  background-color: var(--dusk-bottom);
+  color: var(--paper);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  /* The game is played by clicking, so text selection is disabled page-wide. */
+  user-select: none;
+  -webkit-user-select: none;
+  /* Sunburst fan rising from the base, over a navy gradient. */
+  background:
+    repeating-conic-gradient(from 0deg at 50% 115%, rgb(198 154 62 / 0.08) 0deg 3deg, transparent 3deg 12deg),
+    linear-gradient(180deg, var(--dusk-top), var(--dusk-bottom));
+}
+
+button {
+  font: inherit;
+  color: var(--ink);
+  background: var(--paper-light);
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  padding: 0.4rem 0.9rem;
+  box-shadow: 3px 3px 0 var(--ink);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  transition: transform 80ms ease, box-shadow 80ms ease, background 120ms ease, color 120ms ease;
+}
+
+button:hover:not(:disabled) {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+/* A second, inner frame instead of the browser's blue ring. Takes the text colour, so it shows on paper, ink and red alike. */
+button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -6px;
+}
+
+button:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+button:disabled {
+  opacity: 0.5;
+  box-shadow: none;
+}
